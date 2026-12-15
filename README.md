@@ -2,7 +2,7 @@
 
 # Diego Suque
 
-### Product Designer crafting simple experiences for complex products.
+### Product Designer & Front-end Developer
 
 <p><b>Fintech · B2B products · Design Systems · AI-assisted prototyping</b></p>
 
